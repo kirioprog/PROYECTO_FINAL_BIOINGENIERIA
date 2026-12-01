@@ -4,7 +4,7 @@ Demo educativa en español que localiza la cara interna del párpado inferior y 
 
 [Abrir la demo en GitHub Pages](https://kirioprog.github.io/PROYECTO_FINAL_BIOINGENIERIA/) · [Informe con los resultados del estudio](INFORME.md)
 
-En el PC o en Chrome para Android, abre la demo y toca **Analizar ejemplo**, **Elegir archivo** o **Tomar foto** si tu dispositivo ofrece cámara. El sitio web funciona desde GitHub Pages con los archivos estáticos de `app/`.
+En el PC o en Chrome para Android, abre la demo y toca **Analizar ejemplo**, **Elegir archivo** o **Tomar foto** si tu dispositivo ofrece cámara. El primer análisis descarga unos 11 MB de GitHub Pages entre el modelo y el motor de inferencia. El tiempo depende de tu conexión.
 
 ## Abrir una copia local en Windows
 
@@ -46,7 +46,7 @@ py -3.12 -m venv .venv
 .\.venv\Scripts\python.exe -m playwright install chromium
 ```
 
-La segunda línea es opcional en equipos que usan CPU. Para medir se puede usar Chromium instalado por Playwright o Edge en Windows. Descarga la colección del autor en `datos/eyes-defy-anemia.zip` y los pesos iniciales en `datos/mobilenet_v2-7ebf99e0.pth`. Ejecuta el comando siguiente para verificar las máscaras, entrenar el modelo, medir las fotos y regenerar el informe. [Colección de imágenes](https://doi.org/10.21227/t5s2-4j73) · [Pesos MobileNetV2 de TorchVision](https://download.pytorch.org/models/mobilenet_v2-7ebf99e0.pth)
+La segunda línea es opcional en equipos que usan CPU. Para medir se puede usar Chromium instalado por Playwright o Edge en Windows. Guarda la colección original como `datos/eyes-defy-anemia.zip` y los pesos iniciales como `datos/mobilenet_v2-7ebf99e0.pth`. Ejecuta el comando siguiente para verificar las máscaras, entrenar el modelo, medir las fotos y regenerar el informe. [Colección de imágenes](https://doi.org/10.21227/t5s2-4j73) · [Pesos MobileNetV2 de TorchVision](https://download.pytorch.org/models/mobilenet_v2-7ebf99e0.pth)
 
 ```powershell
 .\.venv\Scripts\python.exe -m entrenamiento.reproducir

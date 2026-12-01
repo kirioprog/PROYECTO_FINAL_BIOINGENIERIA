@@ -16,7 +16,7 @@ La demo será una **aplicación web en español para Android y PC**. Podrás tom
 
 ## 3. Llevarlo a tu celular
 
-El proyecto se encuentra en su propia carpeta, `C:\Users\danie\Documents\Proyecto Anemia`. El entrenamiento se ejecutará en Python y la web usará el modelo exportado con ONNX Runtime. La cámara y la galería funcionarán desde Chrome en Android, y en PC podrás abrir un archivo. **La foto se procesará en la memoria del dispositivo.** La guía de captura pedirá un primer plano con luz uniforme, sin flash ni filtros. [ONNX Runtime Web](https://onnxruntime.ai/docs/tutorials/web/)
+El entrenamiento se ejecutará en Python y la web usará el modelo exportado con ONNX Runtime. La cámara y la galería funcionarán desde Chrome en Android, y en PC podrás abrir un archivo. **La foto se procesará en la memoria del dispositivo.** La guía de captura pedirá un primer plano con luz uniforme, sin flash ni filtros. [ONNX Runtime Web](https://onnxruntime.ai/docs/tutorials/web/)
 
 ## 4. Comprobar que funciona y entregar la demo
 
