@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.py[cod]
+*.tmp
+
+# Insumos del estudio y archivos por participante que se regeneran localmente.
+/datos/eyes-defy-anemia.zip
+/datos/mobilenet_v2-7ebf99e0.pth
+/datos/cache_segmentacion/
+/datos/mediciones.json
+/datos/segmentacion.json

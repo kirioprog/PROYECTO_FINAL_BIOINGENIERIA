@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f7f3">
+  <title>Análisis de la conjuntiva · Proyecto Anemia</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="./estilos.css">
+  <script type="module" src="./interfaz.mjs"></script>
+</head>
+<body>
+  <a class="salto" href="#analisis">Saltar al análisis</a>
+  <svg xmlns="http://www.w3.org/2000/svg" class="simbolos" aria-hidden="true">
+    <symbol id="ojo" viewBox="0 0 40 40"><path d="M3 19c4.4-7 10.4-10.8 17-10.8S32.6 12 37 19c-4.4 7-10.4 10.8-17 10.8S7.4 26 3 19Z"/><circle cx="20" cy="19" r="5.1"/><path d="M10 31.5a19.6 19.6 0 0 0 20 0"/></symbol>
+    <symbol id="imagen" viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="3"/><circle cx="9" cy="9" r="1.5"/><path d="m4 17 4.5-4.6 3.2 3.1 4.3-5 4.2 4.3"/></symbol>
+    <symbol id="camara" viewBox="0 0 24 24"><path d="M3 7.5h4l1.6-3h6.8l1.6 3h4v12H3Z"/><circle cx="12" cy="13.3" r="3.6"/></symbol>
+    <symbol id="cargar" viewBox="0 0 24 24"><path d="M12 15V4m-4 4 4-4 4 4M4.5 15v4.8H19.5V15"/></symbol>
+    <symbol id="candado" viewBox="0 0 24 24"><rect x="5.4" y="10" width="13.2" height="10.5" rx="2.4"/><path d="M8.3 10V7.2a3.7 3.7 0 0 1 7.4 0V10m-3.7 5v1.4"/></symbol>
+    <symbol id="sol" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3.7"/><path d="M12 2.5v2m0 15v2M2.5 12h2m15 0h2M5.3 5.3l1.5 1.5m10.4 10.4 1.5 1.5M5.3 18.7l1.5-1.5M17.2 6.8l1.5-1.5"/></symbol>
+    <symbol id="encuadre" viewBox="0 0 24 24"><path d="M3 8V4h4m10 0h4v4M3 16v4h4m10 0h4v-4M5.5 12s2.5-4 6.5-4 6.5 4 6.5 4-2.5 4-6.5 4-6.5-4-6.5-4Z"/><circle cx="12" cy="12" r="1.2"/></symbol>
+    <symbol id="enfoque" viewBox="0 0 24 24"><circle cx="12" cy="12" r="6.8"/><circle cx="12" cy="12" r="2"/><path d="M12 2.5v3m0 13v3M2.5 12h3m13 0h3"/></symbol>
+    <symbol id="flecha" viewBox="0 0 24 24"><path d="M4 12h15m-5-5 5 5-5 5"/></symbol>
+    <symbol id="menos" viewBox="0 0 24 24"><path d="m6.5 6.5 11 11m0-11-11 11"/></symbol>
+    <symbol id="libro" viewBox="0 0 24 24"><path d="M3 4.5c3.7-.7 6.5-.4 9 1.4 2.5-1.8 5.3-2.1 9-1.4v14c-3.7-.7-6.5-.4-9 1.4-2.5-1.8-5.3-2.1-9-1.4Zm9 1.4v14"/></symbol>
+    <symbol id="desplegar" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+  </svg>
+  <header class="cabecera">
+    <div class="contenedor cabecera-interior">
+      <a class="marca" href="#analisis" aria-label="Proyecto Anemia, ir al análisis">
+        <span class="marca-simbolo"><svg class="icono" aria-hidden="true"><use href="#ojo"/></svg></span>
+        <span>Proyecto Anemia</span>
+      </a>
+      <nav aria-label="Navegación principal">
+        <a href="#analisis" aria-current="location">Análisis</a>
+        <a href="#guia">Guía<span class="nav-largo"> de captura</span></a>
+        <a href="#metodo">Método</a>
+      </nav>
+    </div>
+  </header>
+  <main class="contenedor">
+    <section id="analisis" class="introduccion" aria-labelledby="titulo">
+      <h1 id="titulo">Análisis de la conjuntiva</h1>
+      <p>Localiza el tejido del párpado inferior y explora su color a partir de una fotografía.</p>
+    </section>
+    <noscript><p class="aviso-error">Activa JavaScript en tu navegador para procesar una fotografía.</p></noscript>
+    <div class="espacio-trabajo">
+      <div class="principal">
+        <section class="panel panel-foto" aria-labelledby="titulo-foto">
+          <header class="panel-cabecera">
+            <h2 id="titulo-foto">Fotografía</h2>
+            <button id="quitar" type="button" class="accion-texto" hidden><svg class="icono" aria-hidden="true"><use href="#menos"/></svg>Quitar foto</button>
+          </header>
+          <input type="file" id="archivo" accept="image/jpeg,image/png,image/webp" hidden>
+          <input type="file" id="camara-nativa" accept="image/*" capture="environment" hidden>
+          <div id="zona-carga" class="zona-carga">
+            <div id="portada-carga" class="portada-carga">
+              <span class="marco-carga" aria-hidden="true"><svg class="icono"><use href="#imagen"/></svg></span>
+              <h3>Selecciona una fotografía</h3>
+              <p class="ayuda-arrastrar">También puedes arrastrar una imagen aquí.</p>
+              <p class="ayuda-movil">Elige una foto de la galería o usa la cámara.</p>
+            </div>
+            <div id="visor" class="visor" hidden>
+              <div class="escenario">
+                <div class="marco-foto">
+                  <canvas id="foto" width="1" height="1" aria-label="Fotografía seleccionada del párpado inferior" role="img"></canvas>
+                  <canvas id="contorno" width="1" height="1" aria-hidden="true" hidden></canvas>
+                </div>
+              </div>
+              <div class="pie-foto">
+                <span id="nombre-foto"></span>
+                <button type="button" id="alternar-contorno" class="accion-texto accion-contorno" aria-pressed="true" hidden><span class="muestra-contorno" aria-hidden="true"></span><span id="etiqueta-contorno">Ocultar contorno</span></button>
+              </div>
+            </div>
+            <div class="acciones-carga">
+              <button id="elegir" class="boton boton-principal" type="button"><svg class="icono" aria-hidden="true"><use href="#cargar"/></svg><span id="etiqueta-elegir">Elegir archivo</span></button>
+              <button id="tomar" class="boton boton-secundario accion-camara" type="button"><svg class="icono" aria-hidden="true"><use href="#camara"/></svg>Tomar foto</button>
+              <a id="ver-resultado" class="accion-texto enlace-resultado" href="#resultados" hidden>Ver resultado <svg class="icono" aria-hidden="true"><use href="#flecha"/></svg></a>
+            </div>
+            <p class="formatos">JPG, PNG o WebP · Hasta 24 megapíxeles</p>
+          </div>
+          <div id="estado-proceso" class="progreso" role="status" hidden><span class="indicador-progreso" aria-hidden="true"></span><span id="mensaje-proceso"></span></div>
+          <div id="error" class="aviso-error" role="alert" hidden></div>
+          <p class="privacidad"><svg class="icono" aria-hidden="true"><use href="#candado"/></svg>Tu fotografía se procesa en la memoria de este dispositivo.</p>
+        </section>
+        <section id="resultados" class="panel resultados" aria-labelledby="titulo-resultados" tabindex="-1" hidden>
+          <h2 id="titulo-resultados">Resultado del análisis</h2>
+          <div class="bloque-calidad">
+            <div class="fila-etiqueta"><h3>Calidad de la captura</h3><span id="calidad" class="calidad"></span></div>
+            <ul id="motivos" class="motivos" hidden></ul>
+          </div>
+          <div class="estimacion">
+            <h3 id="estimacion"></h3>
+            <p id="razon-estimacion"></p>
+            <p class="recordatorio">La evaluación clínica de anemia requiere medir la hemoglobina en sangre.</p>
+          </div>
+        </section>
+        <section id="color" class="panel panel-color" aria-labelledby="titulo-color" hidden>
+          <h2 id="titulo-color">Color del tejido</h2>
+          <p id="recuento" class="recuento"></p>
+          <dl class="medidas">
+            <div><dt>Eje verde–rojo (a*)</dt><dd id="valor-a">—</dd></div>
+            <div><dt>Rojo relativo</dt><dd id="valor-rojo">—</dd></div>
+            <div><dt>Saturación</dt><dd id="valor-saturacion">—</dd></div>
+          </dl>
+          <figure id="panel-histograma" class="histograma" hidden>
+            <figcaption>Distribución del color (a*)</figcaption>
+            <div id="grafico" class="grafico" role="img">
+              <div class="eje-y" aria-hidden="true"><span id="eje-y-max"></span><span>0 %</span></div>
+              <div id="barras" class="barras" aria-hidden="true"></div>
+              <div class="eje-x" aria-hidden="true"><span id="eje-x-min"></span><span id="eje-x-max"></span></div>
+            </div>
+            <p id="resumen-histograma" class="resumen-histograma"></p>
+          </figure>
+        </section>
+      </div>
+      <aside id="guia" class="panel panel-guia" aria-labelledby="titulo-guia">
+        <h2 id="titulo-guia">Guía de captura</h2>
+        <figure id="figura-ejemplo" class="figura-ejemplo" hidden>
+          <img id="foto-ejemplo" alt="Primer plano de la cara interna del párpado inferior en una fotografía del estudio" decoding="async">
+          <figcaption>
+            <span>Foto de referencia</span>
+            <button type="button" id="usar-ejemplo">Analizar ejemplo<svg class="icono" aria-hidden="true"><use href="#flecha"/></svg></button>
+          </figcaption>
+        </figure>
+        <ul class="instrucciones">
+          <li><span class="icono-guia"><svg class="icono" aria-hidden="true"><use href="#sol"/></svg></span><div><h3>Luz uniforme</h3><p>Usa luz difusa, sin flash ni filtros. Evita las sombras sobre el ojo.</p></div></li>
+          <li><span class="icono-guia"><svg class="icono" aria-hidden="true"><use href="#encuadre"/></svg></span><div><h3>Párpado inferior visible</h3><p>Encuadra un solo ojo y muestra la cara interna del párpado inferior.</p></div></li>
+          <li><span class="icono-guia"><svg class="icono" aria-hidden="true"><use href="#enfoque"/></svg></span><div><h3>Tejido enfocado</h3><p>Mantén la cámara estable y enfoca el tejido antes de tomar la foto.</p></div></li>
+        </ul>
+      </aside>
+    </div>
+    <details id="metodo" class="metodo">
+      <summary><svg class="icono" aria-hidden="true"><use href="#libro"/></svg><span>Cómo se interpreta el análisis</span><svg class="icono indicador-detalle" aria-hidden="true"><use href="#desplegar"/></svg></summary>
+      <div class="detalle-metodo">
+        <p>El modelo localiza la conjuntiva palpebral, el tejido que recubre el interior del párpado. El contorno indica el área propuesta por el modelo. Comprueba que siga el tejido visible en tu foto.</p>
+        <p>Dentro de esa área se miden el eje verde–rojo del espacio CIELAB (a*), la proporción de rojo y la saturación. El histograma muestra cómo se distribuyen los colores de los píxeles analizados.</p>
+        <p>La referencia clínica prevista corresponde a adultos de 18 a 65 años fuera del embarazo. Las imágenes del estudio Eyes-defy-anemia proceden de Italia e India y se capturaron en condiciones controladas. Una cámara o iluminación distinta puede producir otras mediciones.</p>
+        <p>Un porcentaje solo se muestra cuando existen controles de calidad y una calibración respaldada para la franja de la estimación. La confirmación de anemia requiere un hemograma.</p>
+      </div>
+    </details>
+    <p class="nota-final">Prototipo educativo para el estudio de la conjuntiva.
+      <a href="https://github.com/kirioprog/PROYECTO_FINAL_BIOINGENIERIA/blob/main/INFORME.md">Informe del proyecto</a>
+      · <a href="./CREDITOS.txt">Créditos</a>
+    </p>
+    <p id="anuncio" class="solo-lector" role="status"></p>
+  </main>
+</body>
+</html>

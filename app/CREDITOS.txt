@@ -1,0 +1,15 @@
+Proyecto Final de Bioingeniería · Análisis de la conjuntiva
+
+Fotografía de ejemplo
+Eyes-defy-anemia, Giovanni Dimauro, Rosalia Maglietta, Thulasi Bai
+y Sivachandar Kasiviswanathan, IEEE DataPort, 2022.
+https://doi.org/10.21227/T5S2-4J73
+Creative Commons Atribución 4.0 Internacional.
+https://creativecommons.org/licenses/by/4.0/
+La fotografía original fue orientada, reducida a 900 × 1200 píxeles
+y exportada sin los metadatos de captura.
+
+Motor de inferencia
+ONNX Runtime Web 1.22.0, Microsoft.
+https://onnxruntime.ai/docs/tutorials/web/
+Consulta vendor/LICENSE.txt y vendor/ThirdPartyNotices.txt.

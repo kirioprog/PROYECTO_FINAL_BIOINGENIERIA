@@ -1,0 +1,11 @@
+# Entorno de entrenamiento y evaluación. La web sólo necesita su servidor estático.
+torch==2.8.0
+torchvision==0.23.0
+numpy==2.4.6
+pillow==13.0.0
+onnx==1.17.0
+onnxruntime==1.22.0
+openpyxl==3.1.5
+scipy==1.15.3
+scikit-learn==1.7.2
+playwright==1.60.0

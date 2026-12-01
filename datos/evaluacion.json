@@ -1,0 +1,467 @@
+{
+  "auditoria": {
+    "participantes": 218,
+    "con_hb": 217,
+    "18_a_65": 199,
+    "con_altitud_residencia": 0,
+    "mujeres": 86,
+    "mujeres_con_dato_embarazo": 0,
+    "centros": {
+      "India": 95,
+      "Italy": 123
+    },
+    "por_grupo": {
+      "entrenamiento": {
+        "total": 130,
+        "aceptadas": 130,
+        "centros": {
+          "India": 57,
+          "Italy": 73
+        },
+        "motivos_calidad": {}
+      },
+      "calibracion": {
+        "total": 44,
+        "aceptadas": 44,
+        "centros": {
+          "India": 19,
+          "Italy": 25
+        },
+        "motivos_calidad": {}
+      },
+      "prueba": {
+        "total": 44,
+        "aceptadas": 44,
+        "centros": {
+          "India": 19,
+          "Italy": 25
+        },
+        "motivos_calidad": {}
+      }
+    }
+  },
+  "protocolo": {
+    "features": [
+      "a_estrella",
+      "rojo_relativo",
+      "saturacion"
+    ],
+    "cortes_fijos_franjas": [
+      0,
+      0.2,
+      0.4,
+      0.6,
+      0.8,
+      1
+    ],
+    "umbral_clasificacion": 0.5,
+    "n_minimo_por_franja": 15,
+    "ancho_maximo_ic95_wilson": 0.4,
+    "error_medio_absoluto_maximo_por_franja": 0.1,
+    "otros_criterios": "La media predicha debe caer dentro del intervalo, la pendiente de la sigmoide debe ser positiva y el Brier de calibración cruzada debe mejorar el de la constante de prevalencia de entrenamiento."
+  },
+  "primaria": {
+    "participantes": {
+      "entrenamiento": {
+        "total": 130,
+        "con_referencia": 0,
+        "positivos": 0,
+        "aceptadas_con_referencia": 0,
+        "positivos_aceptados": 0
+      },
+      "calibracion": {
+        "total": 44,
+        "con_referencia": 0,
+        "positivos": 0,
+        "aceptadas_con_referencia": 0,
+        "positivos_aceptados": 0
+      },
+      "prueba": {
+        "total": 44,
+        "con_referencia": 0,
+        "positivos": 0,
+        "aceptadas_con_referencia": 0,
+        "positivos_aceptados": 0
+      }
+    },
+    "prevalencia_entrenamiento_aceptadas": null,
+    "calibracion": {
+      "n": 0,
+      "brier_cruzado": null,
+      "brier_constante": null,
+      "franjas": []
+    },
+    "prueba": {
+      "total": 44,
+      "con_referencia": 0,
+      "positivos": 0,
+      "aceptadas_con_referencia": 0,
+      "positivos_aceptados": 0,
+      "rechazadas_calidad": 0,
+      "rechazadas_con_referencia": 0,
+      "positivos_rechazados_calidad": 0,
+      "sobre_fotos_aceptadas": {
+        "n": 0,
+        "matriz": null,
+        "brier": null,
+        "brier_constante": null,
+        "auc_roc": null,
+        "franjas": [
+          {
+            "desde": 0,
+            "hasta": 0.2,
+            "n": 0,
+            "positivos": 0,
+            "frecuencia": null,
+            "ic95_wilson": [
+              null,
+              null
+            ],
+            "prediccion_media": null
+          },
+          {
+            "desde": 0.2,
+            "hasta": 0.4,
+            "n": 0,
+            "positivos": 0,
+            "frecuencia": null,
+            "ic95_wilson": [
+              null,
+              null
+            ],
+            "prediccion_media": null
+          },
+          {
+            "desde": 0.4,
+            "hasta": 0.6,
+            "n": 0,
+            "positivos": 0,
+            "frecuencia": null,
+            "ic95_wilson": [
+              null,
+              null
+            ],
+            "prediccion_media": null
+          },
+          {
+            "desde": 0.6,
+            "hasta": 0.8,
+            "n": 0,
+            "positivos": 0,
+            "frecuencia": null,
+            "ic95_wilson": [
+              null,
+              null
+            ],
+            "prediccion_media": null
+          },
+          {
+            "desde": 0.8,
+            "hasta": 1,
+            "n": 0,
+            "positivos": 0,
+            "frecuencia": null,
+            "ic95_wilson": [
+              null,
+              null
+            ],
+            "prediccion_media": null
+          }
+        ]
+      },
+      "emitidas_web": 0,
+      "sin_estimacion_web": 44,
+      "sobre_emitidas_con_referencia": {
+        "n": 0,
+        "matriz": null,
+        "brier": null,
+        "brier_constante": null,
+        "auc_roc": null,
+        "franjas": [
+          {
+            "desde": 0,
+            "hasta": 0.2,
+            "n": 0,
+            "positivos": 0,
+            "frecuencia": null,
+            "ic95_wilson": [
+              null,
+              null
+            ],
+            "prediccion_media": null
+          },
+          {
+            "desde": 0.2,
+            "hasta": 0.4,
+            "n": 0,
+            "positivos": 0,
+            "frecuencia": null,
+            "ic95_wilson": [
+              null,
+              null
+            ],
+            "prediccion_media": null
+          },
+          {
+            "desde": 0.4,
+            "hasta": 0.6,
+            "n": 0,
+            "positivos": 0,
+            "frecuencia": null,
+            "ic95_wilson": [
+              null,
+              null
+            ],
+            "prediccion_media": null
+          },
+          {
+            "desde": 0.6,
+            "hasta": 0.8,
+            "n": 0,
+            "positivos": 0,
+            "frecuencia": null,
+            "ic95_wilson": [
+              null,
+              null
+            ],
+            "prediccion_media": null
+          },
+          {
+            "desde": 0.8,
+            "hasta": 1,
+            "n": 0,
+            "positivos": 0,
+            "frecuencia": null,
+            "ic95_wilson": [
+              null,
+              null
+            ],
+            "prediccion_media": null
+          }
+        ]
+      }
+    }
+  },
+  "exploratoria": {
+    "participantes": {
+      "entrenamiento": {
+        "total": 130,
+        "con_referencia": 117,
+        "positivos": 42,
+        "aceptadas_con_referencia": 117,
+        "positivos_aceptados": 42
+      },
+      "calibracion": {
+        "total": 44,
+        "con_referencia": 41,
+        "positivos": 20,
+        "aceptadas_con_referencia": 41,
+        "positivos_aceptados": 20
+      },
+      "prueba": {
+        "total": 44,
+        "con_referencia": 40,
+        "positivos": 17,
+        "aceptadas_con_referencia": 40,
+        "positivos_aceptados": 17
+      }
+    },
+    "prevalencia_entrenamiento_aceptadas": 0.358974358974359,
+    "calibracion": {
+      "n": 41,
+      "brier_cruzado": 0.08995150127863538,
+      "brier_constante": 0.2664485816455797,
+      "franjas": [
+        {
+          "desde": 0,
+          "hasta": 0.2,
+          "n": 16,
+          "positivos": 0,
+          "frecuencia": 0.0,
+          "ic95_wilson": [
+            0.0,
+            0.19360768053443644
+          ],
+          "prediccion_media": 0.06520206191187762,
+          "respaldada": true
+        },
+        {
+          "desde": 0.2,
+          "hasta": 0.4,
+          "n": 2,
+          "positivos": 1,
+          "frecuencia": 0.5,
+          "ic95_wilson": [
+            0.09453120573423074,
+            0.9054687942657693
+          ],
+          "prediccion_media": 0.30327490678562485,
+          "respaldada": false
+        },
+        {
+          "desde": 0.4,
+          "hasta": 0.6,
+          "n": 3,
+          "positivos": 2,
+          "frecuencia": 0.6666666666666666,
+          "ic95_wilson": [
+            0.20765960080204782,
+            0.9385080552796038
+          ],
+          "prediccion_media": 0.4919845375005119,
+          "respaldada": false
+        },
+        {
+          "desde": 0.6,
+          "hasta": 0.8,
+          "n": 7,
+          "positivos": 5,
+          "frecuencia": 0.7142857142857143,
+          "ic95_wilson": [
+            0.3589344518326194,
+            0.9177810759959433
+          ],
+          "prediccion_media": 0.6950612900674009,
+          "respaldada": false
+        },
+        {
+          "desde": 0.8,
+          "hasta": 1,
+          "n": 13,
+          "positivos": 12,
+          "frecuencia": 0.9230769230769231,
+          "ic95_wilson": [
+            0.6668604907890041,
+            0.9862895787574433
+          ],
+          "prediccion_media": 0.9259199662930488,
+          "respaldada": false
+        }
+      ],
+      "pliegues": 5
+    },
+    "prueba": {
+      "total": 44,
+      "con_referencia": 40,
+      "positivos": 17,
+      "aceptadas_con_referencia": 40,
+      "positivos_aceptados": 17,
+      "rechazadas_calidad": 0,
+      "rechazadas_con_referencia": 0,
+      "positivos_rechazados_calidad": 0,
+      "sobre_fotos_aceptadas": {
+        "n": 40,
+        "matriz": {
+          "vp": 14,
+          "fn": 3,
+          "fp": 7,
+          "vn": 16,
+          "sensibilidad": {
+            "n": 17,
+            "positivos": 14,
+            "frecuencia": 0.8235294117647058,
+            "ic95_wilson": [
+              0.5897054143116588,
+              0.9380887336237901
+            ]
+          },
+          "especificidad": {
+            "n": 23,
+            "positivos": 16,
+            "frecuencia": 0.6956521739130435,
+            "ic95_wilson": [
+              0.491342437312408,
+              0.8439597554678597
+            ]
+          }
+        },
+        "brier": 0.14837243530945537,
+        "brier_constante": 0.24873438527284675,
+        "auc_roc": 0.8695652173913044,
+        "franjas": [
+          {
+            "desde": 0,
+            "hasta": 0.2,
+            "n": 12,
+            "positivos": 0,
+            "frecuencia": 0.0,
+            "ic95_wilson": [
+              0.0,
+              0.2424940066552408
+            ],
+            "prediccion_media": 0.0879674461169067
+          },
+          {
+            "desde": 0.2,
+            "hasta": 0.4,
+            "n": 5,
+            "positivos": 2,
+            "frecuencia": 0.4,
+            "ic95_wilson": [
+              0.11762077423264794,
+              0.769275718723987
+            ],
+            "prediccion_media": 0.2927445085141184
+          },
+          {
+            "desde": 0.4,
+            "hasta": 0.6,
+            "n": 6,
+            "positivos": 3,
+            "frecuencia": 0.5,
+            "ic95_wilson": [
+              0.18761630648265054,
+              0.8123836935173494
+            ],
+            "prediccion_media": 0.5127979406160044
+          },
+          {
+            "desde": 0.6,
+            "hasta": 0.8,
+            "n": 7,
+            "positivos": 3,
+            "frecuencia": 0.42857142857142855,
+            "ic95_wilson": [
+              0.1582198552514697,
+              0.7495416354723428
+            ],
+            "prediccion_media": 0.6732595296680207
+          },
+          {
+            "desde": 0.8,
+            "hasta": 1,
+            "n": 10,
+            "positivos": 9,
+            "frecuencia": 0.9,
+            "ic95_wilson": [
+              0.5958499732047616,
+              0.982123786904927
+            ],
+            "prediccion_media": 0.8994297002035132
+          }
+        ]
+      }
+    },
+    "referencia": "Hb medida por debajo de 12 g/dL en mujeres o 13 g/dL en hombres de 18 a 65 años, sin ajustar por altitud ni verificar embarazo. Este indicador de laboratorio solo se usa en el informe.",
+    "parametros_modelo": {
+      "media": [
+        37.40628422811893,
+        0.48762507111365294,
+        0.5254206189653079
+      ],
+      "escala": [
+        4.745712310127789,
+        0.04139386290693832,
+        0.06931100387732221
+      ],
+      "pesos": [
+        -0.4289879792044634,
+        -2.196501895475113,
+        1.0453776172194063
+      ],
+      "intercepto": -0.9501558284180844,
+      "pendiente": 1.6488896584581907,
+      "sesgo": 0.7976035797810603
+    }
+  }
+}
